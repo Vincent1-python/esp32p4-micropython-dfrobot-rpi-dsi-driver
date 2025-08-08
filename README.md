@@ -7,8 +7,8 @@ A high-performance **native C** MicroPython module that drives the **5-inch, 800
 | **Panel**      | 5" IPS, 800 × 480, 5-point capacitive touch             |
 | **Interface**  | Raspberry-Pi DSI (adapted to ESP32-P4 MIPI-DSI)         |
 | **Brightness** | 550 cd/m², full-laminated, anti-glare, anti-fingerprint |
-| **Colors**     | 24-bit RGB (16.7 M)                                     |
-| **Touch**      | Capacitive, I²C 0x45                                    |
+| **Colors**     | 16-bit RGB (16.7 M)                                     |
+| **Touch**      | Capacitive, I²C 0x38                                    |
 
 ---
 
